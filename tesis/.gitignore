@@ -1,0 +1,22 @@
+# Modelos y proyectos pesados: van a la nube (Drive/Mega), no al repo
+*.blend
+*.blend1
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.uasset
+*.umap
+*.zpr
+*.ztl
+*.spp
+*.psd
+*.exr
+*.mp4
+*.mov
+unreal/**/Saved/
+unreal/**/Intermediate/
+unreal/**/Binaries/
+unreal/**/DerivedDataCache/
+# Excepciones: renders y capturas livianos sí van
+!renders/**
